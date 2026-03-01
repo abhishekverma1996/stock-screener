@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Stock Screener">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0b1220" />
+      <stop offset="100%" stop-color="#17223b" />
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="32" fill="url(#bg)" />
+  <g stroke="#334155" stroke-width="2" opacity="0.6">
+    <line x1="28" y1="140" x2="164" y2="140" />
+    <line x1="28" y1="112" x2="164" y2="112" />
+    <line x1="28" y1="84" x2="164" y2="84" />
+  </g>
+  <polyline fill="none" stroke="url(#line)" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" points="34,126 66,98 92,108 126,74 158,62" />
+  <circle cx="158" cy="62" r="8" fill="#38bdf8" />
+</svg>
